@@ -1,13 +1,7 @@
-# http://localhost/ 
 ## 📰 About:
 
 - 📖  Software Engineer
  
-- 🌱  API REST, SOLID, OOP & FP
-
-- 🌑  JavaScript
-
-- 🛸  Living a dream
 
  ## 📫 Reach me on:
   
