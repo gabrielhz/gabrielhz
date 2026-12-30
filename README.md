@@ -1,21 +1,13 @@
-# Oi, eu sou o Gabriel Ramos 👋
+# Gabriel Ramos
 
-**AI Software Engineer** · aplicações com LLM, RAG, agentes de IA e MCP
+Software Engineer at **Coopercompany**, building the member-facing web applications, internal systems and API integrations behind the company's core platforms.
 
-Engenheiro de software full-stack. Hoje desenvolvo as plataformas da Coopercompany, das aplicações web às integrações de API. Antes, trabalhei em um SaaS global de nota fiscal eletrônica e compliance tributário na Avalara, e como consultor independente criando funcionalidades com LLMs.
+I work across the stack with a focus on applied AI: RAG, tool-calling agents, MCP servers and LLM evaluation.
 
-## Stack
+Previously, I built LLM features as an independent consultant and worked on [Avalara](https://www.avalara.com)'s global e-invoicing platform, contributing to its migration from Angular to React micro frontends.
 
-- **IA:** RAG, embeddings, LangChain, LangGraph, MCP, avaliação de LLMs
-- **Frontend:** TypeScript, React, Angular, micro frontends
-- **Backend:** Node.js, Python, Java (Spring Boot), Go, Kafka
-- **Dados:** PostgreSQL, MongoDB, Redis
-- **Cloud e DevOps:** AWS, Terraform, Docker, Kubernetes, CI/CD
+## Selected work
 
-## Projeto em destaque
+- [BalnaSC](https://github.com/gabrielhz/BalnaSC): map of beach water quality in Santa Catarina, Brazil. 2nd place, CESUSC Hackathon 2022.2.
 
-🏆 [**BalnaSC**](https://github.com/gabrielhz/BalnaSC): mapa da balneabilidade das praias de Santa Catarina. 2º lugar no Hackathon CESUSC 2022.2.
-
-## Contato
-
-[LinkedIn](https://www.linkedin.com/in/gabrielhz/) · [E-mail](mailto:gabrielramoscardoso@hotmail.com) · [Instagram](https://www.instagram.com/gabriielrms/) · [Discord](https://discordapp.com/users/496809346739732490)
+[LinkedIn](https://www.linkedin.com/in/gabrielhz/) · [Email](mailto:gabrielramoscardoso@hotmail.com)
